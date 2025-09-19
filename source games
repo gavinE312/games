@@ -1,0 +1,31 @@
+<!doctype html>
+<html>
+
+<head>
+  <title>jugbandi</title>
+  <link rel="icon" type="image/x-icon" href="/anomism.ico">
+  <style>
+    a:link {
+      color: #bd93f9;
+      background-color: transparent;
+      text-decoration: none;
+    }
+ a:visited {
+      color: #bd93f9;
+      background-color: transparent;
+      text-decoration: none;
+    }
+
+    a:hover {
+      color: #bd93f9;
+      background-color: #44475a;
+      text-decoration: underline;
+    }
+  </style>
+</head>
+<body style="background-color:#282a36" , style="font-family:Trebuchet MS, sans-serif" , text="#6272a4">
+  <a href=".github/workflows/static.yml">games</a>
+  <br>
+</body>
+
+</html>
